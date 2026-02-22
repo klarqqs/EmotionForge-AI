@@ -1,0 +1,19 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.7.1
+python-multipart==0.0.9
+
+# Emotion detection
+transformers==4.41.2
+torch==2.3.0
+sentencepiece==0.2.0
+
+# Voice transcription
+openai-whisper>=20231105
+
+# Replicate for Stable Diffusion
+replicate==0.28.0
+
+# Utilities
+python-dotenv==1.0.1
+httpx==0.27.0
